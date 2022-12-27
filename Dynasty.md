@@ -1,1 +1,0 @@
-The Dynasty government is modeled similarly to the Monarchy branch, although do not mistake it for a simple copy-paste. The Dynasty government has many unique government mechanics attached to it which gives it a different play style from the traditional Monarchies of the base game.
