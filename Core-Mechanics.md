@@ -1,0 +1,3 @@
+| ![](https://eu4.paradoxwikis.com/images/thumb/4/4e/Privilege_check.png/28px-Privilege_check.png) | Privilege | ![Crownland Share](https://eu4.paradoxwikis.com/images/thumb/e/ed/Crownland.png/28px-Crownland.png) | ![Absolutism](https://eu4.paradoxwikis.com/images/thumb/a/aa/Maximum_absolutism.png/28px-Maximum_absolutism.png) | ![Loyalty](https://eu4.paradoxwikis.com/images/4/44/Attitude_friendly.png) | ![Influence](https://eu4.paradoxwikis.com/images/9/98/Estates_influence.png) | Requirements | Effects |
+| - | - | - | - | - | - | - | - |
+| ![](https://eu4.paradoxwikis.com/images/b/be/Privilege_grant_autonomy.png) | Nobility Land Rights | -5 | -5 | 5 | 5 | None | Scaling to the estate's land ownership, at 100%: |
