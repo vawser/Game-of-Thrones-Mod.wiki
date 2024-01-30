@@ -2,4 +2,4 @@
 | - | - | - | - | - | - | - | - | - |
 | ![](https://eu4.paradoxwikis.com/images/b/be/Privilege_grant_autonomy.png) | Nobility Land Rights | -5 | -5 | +5 | +5 | None | Scaling to the estate's land ownership, at 100%: +400 Governing Capacity, +10% Governing Cost. | The Nobility Estate gains 10 loyalty |
 | ![](https://eu4.paradoxwikis.com/images/c/c4/Privilege_military_power.png) | Primacy of the Nobility | -10 | -5 | -5 | +10 | None | Monthly Military Power: +1, Nobility Max Privileges: +1.00 | Gain 5 Legitimacy |
-| ![](https://eu4.paradoxwikis.com/images/9/92/Privilege_promote_purbias.png) | Nobility in Officer Corps | 0 | -5 | 0 | -5 | Have 30 Army Tradition | Yearly Army Tradition Decay: -0.5%, General Cost: -10.0% | Lose 5.0 Army Tradition |
+| ![](https://eu4.paradoxwikis.com/images/9/92/Privilege_promote_purbias.png) | Nobility in Officer Corps | 0 | -5 | 0 | 5 | Have 30 Army Tradition | Yearly Army Tradition Decay: -0.5%, General Cost: -10.0% | Lose 5.0 Army Tradition |
