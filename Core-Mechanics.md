@@ -1,3 +1,5 @@
+# Estate Privileges
+## Nobility Estate
 | Privilege | ![Loyalty](https://eu4.paradoxwikis.com/images/4/44/Attitude_friendly.png) | ![Influence](https://eu4.paradoxwikis.com/images/9/98/Estates_influence.png) | ![Crownland Share](https://eu4.paradoxwikis.com/images/thumb/e/ed/Crownland.png/28px-Crownland.png) | ![Absolutism](https://eu4.paradoxwikis.com/images/thumb/a/aa/Maximum_absolutism.png/28px-Maximum_absolutism.png) | Requirements | Modifiers | Effects |
 | - | - | - | - | - | - | - | - |
 | Nobility Land Rights | -5 | -5 | +5 | +5 | None | Scaling to the estate's land ownership, at 100%; Governing Capacity: +400, Governing Cost: +10% | The Nobility Estate gains 10 loyalty |
