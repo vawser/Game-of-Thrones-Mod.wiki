@@ -1,4 +1,5 @@
-# Estate Privileges
+# Estate Privileges ( WIP )
+Estate privileges in Westeros Universalis share some similarities with vanilla privileges but also contain some twists. Many of the base game privileges are utilized by this mod, but some have been slightly altered to either increase or decrease the benefits you gain from them. This was done due to the amount of new additions that have been made since the first introduction of estate privileges. Noticing some of the privileges lack any interesting modifiers, slight alterations have been made to make you possibly reconsider some privileges.
 ## Nobility Estate
 | Privilege | ![Loyalty](https://eu4.paradoxwikis.com/images/4/44/Attitude_friendly.png) | ![Influence](https://eu4.paradoxwikis.com/images/9/98/Estates_influence.png) | ![Crownland Share](https://eu4.paradoxwikis.com/images/thumb/e/ed/Crownland.png/28px-Crownland.png) | ![Absolutism](https://eu4.paradoxwikis.com/images/thumb/a/aa/Maximum_absolutism.png/28px-Maximum_absolutism.png) | Requirements | Modifiers | Effects |
 | - | - | - | - | - | - | - | - |
